@@ -1,0 +1,15 @@
+[
+    {
+        "id": 1,
+        "country": "Italie",
+        "surcharge": 1
+    }, {
+        "id": 2,
+        "country": "Suisse",
+        "surcharge": 5
+    }, {
+        "id": 3,
+        "country": "USA",
+        "surcharge": 3
+    }
+]

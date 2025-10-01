@@ -1,0 +1,95 @@
+/* * {
+    margin: 0;
+}
+.navbar {
+    background-color: #0094DB;
+} */
+/* .navbar .autre {
+    display: flex;
+} */
+/* .navbar .autre div {
+    width: 16.66%;
+    margin: 50px 0;
+    text-align: center;
+}
+.navbar .autre .autre_bouton {
+    margin: auto;
+}
+.navbar .autre .autre_bouton img {
+    border-radius: 50%;
+    margin-right: 20px;
+}
+.navbar .autre .recherche {
+    width: 50%;
+    margin: auto;
+}
+.navbar .autre .logo {
+    margin: 0;
+    margin-left: 20px;
+}
+.navbar .autre .logo img {
+    width: auto;
+    height: 175px;
+} */
+/* .navbar .autre div img {
+    height: 50px;
+    margin: auto;
+} */
+/* .navbar .autre div input {
+    width: 744px;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 100px;
+    background-image: url("../image/recherche.png");
+    background-repeat: no-repeat;
+    background-size: 20px 20px;
+    background-position-x: 10px;
+    background-position-y: center;
+    text-indent: 25px;
+} */
+.navbar .autre div input::placeholder {
+    text-align: left;
+}
+
+/* .navbar .navigation {
+    display: flex;
+    border: 1px solid black;
+} */
+/* .navbar .navigation div {
+    width: 24%;
+    text-align: center;
+    padding: 10px 0;
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    background-color: #8FC1D9;
+    transition: all 0.5s ease;
+}
+.navbar .navigation div a {
+    transition: all 0.5s ease;
+}
+.navbar .navigation div:hover {
+    background-color: #121CDB;
+}
+.navbar .navigation div:hover a {
+    color: #ffffff;
+} */
+
+/* .catalogue .categorie {
+    padding: 10px;
+    border-bottom: 1px solid black;
+}
+.catalogue .categorie h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.produits {
+    display: flex;
+}
+.produit {
+    border: 1px solid black;
+    margin: 0 10px;
+    padding: 10px 20px;
+}
+.produit img {
+    width: 100px;
+} */

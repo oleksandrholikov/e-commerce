@@ -1,0 +1,42 @@
+/* :root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+} */
+body {
+  background-color: #d6d8ff;
+  margin-bottom: 30px;
+  font-family: "Open Sans", sans-serif;
+}
+.dropDownProfile{
+  position: absolute;
+  top: 4.5rem;
+  right: 5rem;
+  width: 10rem;
+  /* padding: 0.8rem; */
+  border-radius: 15px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+}
+.dropDownProfile li {
+  list-style: none;
+  padding: 0.8rem;
+  cursor: pointer;
+  border-radius: 15px;
+}
+.dropDownProfile li:hover {
+  background-color: #f5f5f5;
+}
+
+.hammersmith-one {
+  font-family: "Hammersmith One", sans-serif;
+}
